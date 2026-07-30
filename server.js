@@ -14,41 +14,47 @@ const server = http.createServer((req, res) => {
             <head>
                 <meta charset="UTF-8">
                 <style>
-                    html, body {
-                        width: 100vw;
-                        height: 100vh;
+                    /* Wymuszenie na poziomie przeglądarki konkretnej dużej rozdzielczości */
+                    html {
+                        width: 1920px;
+                        height: 250px;
+                    }
+                    body {
+                        width: 1920px;
+                        height: 250px;
                         margin: 0;
-                        padding: 0;
+                        padding: 20px;
                         background: transparent;
                         overflow: hidden;
                         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
                         color: white;
                         display: flex;
-                        align-items: flex-start;
+                        align-items: center;
                         justify-content: flex-start;
+                        box-sizing: border-box;
                     }
                     .container {
-                        width: 650px; /* Zwiększona szerokość paska */
+                        width: 1200px;
                         background: rgba(0, 0, 0, 0.85);
-                        padding: 20px;
-                        border-radius: 16px;
-                        box-shadow: 0 6px 20px rgba(0,0,0,0.6);
-                        border: 2px solid rgba(255,255,255,0.15);
-                        margin: 10px;
+                        padding: 30px;
+                        border-radius: 20px;
+                        box-shadow: 0 8px 30px rgba(0,0,0,0.7);
+                        border: 3px solid rgba(255,255,255,0.2);
+                        box-sizing: border-box;
                     }
                     .header {
                         display: flex;
                         justify-content: space-between;
-                        font-size: 20px; /* Większa czcionka */
+                        font-size: 32px;
                         font-weight: bold;
-                        margin-bottom: 10px;
-                        text-shadow: 1px 1px 3px black;
+                        margin-bottom: 15px;
+                        text-shadow: 2px 2px 4px black;
                     }
                     .progress-bar-bg {
                         width: 100%;
-                        height: 32px; /* Grubszy pasek postępu */
+                        height: 45px;
                         background: rgba(255, 255, 255, 0.2);
-                        border-radius: 16px;
+                        border-radius: 22px;
                         overflow: hidden;
                         position: relative;
                     }
@@ -56,15 +62,16 @@ const server = http.createServer((req, res) => {
                         height: 100%;
                         width: 0%;
                         background: linear-gradient(90deg, #fe2c55, #25f4ee);
-                        border-radius: 16px;
+                        border-radius: 22px;
                         transition: width 0.3s ease-out;
                     }
                     .stats {
                         text-align: right;
-                        font-size: 16px; /* Większe statysty */
-                        margin-top: 8px;
+                        font-size: 26px;
+                        margin-top: 12px;
                         color: #ddd;
-                        font-weight: 600;
+                        font-weight: bold;
+                        text-shadow: 1px 1px 3px black;
                     }
                 </style>
             </head>
