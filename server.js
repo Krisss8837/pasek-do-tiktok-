@@ -14,34 +14,41 @@ const server = http.createServer((req, res) => {
             <head>
                 <meta charset="UTF-8">
                 <style>
-                    body {
+                    html, body {
+                        width: 100vw;
+                        height: 100vh;
                         margin: 0;
                         padding: 0;
                         background: transparent;
+                        overflow: hidden;
                         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
                         color: white;
+                        display: flex;
+                        align-items: flex-start;
+                        justify-content: flex-start;
                     }
                     .container {
-                        width: 400px;
-                        background: rgba(0, 0, 0, 0.75);
-                        padding: 15px;
-                        border-radius: 12px;
-                        box-shadow: 0 4px 15px rgba(0,0,0,0.5);
-                        border: 2px solid rgba(255,255,255,0.1);
+                        width: 650px; /* Zwiększona szerokość paska */
+                        background: rgba(0, 0, 0, 0.85);
+                        padding: 20px;
+                        border-radius: 16px;
+                        box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+                        border: 2px solid rgba(255,255,255,0.15);
+                        margin: 10px;
                     }
                     .header {
                         display: flex;
                         justify-content: space-between;
-                        font-size: 16px;
+                        font-size: 20px; /* Większa czcionka */
                         font-weight: bold;
-                        margin-bottom: 8px;
-                        text-shadow: 1px 1px 2px black;
+                        margin-bottom: 10px;
+                        text-shadow: 1px 1px 3px black;
                     }
                     .progress-bar-bg {
                         width: 100%;
-                        height: 22px;
+                        height: 32px; /* Grubszy pasek postępu */
                         background: rgba(255, 255, 255, 0.2);
-                        border-radius: 11px;
+                        border-radius: 16px;
                         overflow: hidden;
                         position: relative;
                     }
@@ -49,14 +56,15 @@ const server = http.createServer((req, res) => {
                         height: 100%;
                         width: 0%;
                         background: linear-gradient(90deg, #fe2c55, #25f4ee);
-                        border-radius: 11px;
+                        border-radius: 16px;
                         transition: width 0.3s ease-out;
                     }
                     .stats {
                         text-align: right;
-                        font-size: 13px;
-                        margin-top: 5px;
-                        color: #ccc;
+                        font-size: 16px; /* Większe statysty */
+                        margin-top: 8px;
+                        color: #ddd;
+                        font-weight: 600;
                     }
                 </style>
             </head>
